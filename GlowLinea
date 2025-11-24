@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlowLínea - SkinGlow Pocket</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #faf7fa; }
+    header { padding: 20px; text-align: center; font-size: 28px; font-weight: bold; color: #4a2d64; }
+    .hero { display: flex; flex-direction: column; align-items: center; padding: 20px; }
+    .hero img { width: 260px; border-radius: 18px; }
+    .title { font-size: 26px; font-weight: bold; margin-top: 10px; color: #4a2d64; text-align: center; }
+    .subtitle { font-size: 16px; color: #6b6b6b; margin-bottom: 20px; text-align: center; }
+    .price { font-size: 24px; color: #e6398f; font-weight: bold; text-align: center; margin: 10px 0; }
+    .buy-btn { background: #e6398f; color: #fff; padding: 14px 28px; border-radius: 12px; text-decoration: none; font-size: 18px; display: inline-block; margin-top: 10px; }
+    .section { padding: 20px; max-width: 700px; margin: auto; }
+    ul { line-height: 1.7; }
+    footer { text-align: center; padding: 20px; font-size: 14px; color: #777; }
+  </style>
+</head>
+<body>
+  <header>GlowLínea</header>
+
+  <div class="hero">
+    <img src="A_promotional_digital_graphic_for_SkinGlow_Pocket,.png" alt="SkinGlow Pocket" />
+    <div class="title">SkinGlow Pocket</div>
+    <div class="subtitle">Depilación IPL sin dolor, desde casa</div>
+    <div class="price">$49.99 USD</div>
+    <a class="buy-btn" href="#comprar">Comprar ahora</a>
+  </div>
+
+  <div class="section">
+    <h2>Beneficios</h2>
+    <ul>
+      <li>✔ Resultados visibles en 2–4 semanas</li>
+      <li>✔ Tecnología IPL segura para piel</li>
+      <li>✔ Sin dolor y apta para todo tipo de piel</li>
+      <li>✔ Uso portátil: llévala a viajes</li>
+      <li>✔ Ahorra cientos en depilación láser</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Descripción</h2>
+    <p>
+      Di adiós al vello no deseado sin gastar dinero en clínicas. SkinGlow Pocket utiliza tecnología IPL avanzada para debilitar el folículo desde la raíz, ayudándote a conseguir una piel suave, lisa y sin irritación.
+    </p>
+    <p>
+      Con solo 10 minutos semanales, verás resultados reales. Es pequeña, elegante y recargable. Ideal para casa o viaje. Miles de mujeres ya la usan… ¿lista para el cambio?
+    </p>
+  </div>
+
+  <div id="comprar" class="section">
+    <h2>Compra segura</h2>
+    <p>Envío mundial disponible. Pago seguro con tarjeta o PayPal.</p>
+    <a class="buy-btn" href="#">Proceder al pago</a>
+  </div>
+
+  <footer>© 2025 GlowLínea - Todos los derechos reservados</footer>
+</body>
+</html>
